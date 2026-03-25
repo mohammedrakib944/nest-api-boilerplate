@@ -31,7 +31,6 @@ export class PrismaExceptionFilter implements ExceptionFilter {
         typeof exceptionResponse === 'string'
           ? exceptionResponse
           : (exceptionResponse as any).message,
-      timestamp: new Date().toISOString(),
       error: mappedException.name,
     });
   }

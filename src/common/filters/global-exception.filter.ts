@@ -33,7 +33,6 @@ export class GlobalExceptionFilter implements ExceptionFilter {
     return response.status(status).json({
       statusCode: status,
       message,
-      timestamp: new Date().toISOString(),
     });
   }
 }
